@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\yuyuyu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\views\\home\\expenses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\views\\home\\expenses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|c:\\users\\dell\\desktop\\yuyuyu\\yuyuyu\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E498C5D-C10D-4B3D-86D0-9AC36D92596B}|yuyuyu\\yuyuyu.csproj|solutionrelative:yuyuyu\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\.gitignore",
+              "RelativeDocumentMoniker": "yuyuyu\\.gitignore",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\.gitignore",
+              "RelativeToolTip": "yuyuyu\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG/SURBVDhPrZRNTgIxFMerDIaEhHgU97JxwUKGGaNeQJdyCY0XUBDWGhg4AB\u002BuvQk7OQCRFTP1fXWmMxUMCT94ee177eu/LVQdFK31kTSJ0WgEIa0SMJ2A6QTHcF9iicQqlYpa/6zv2\u002B2HD5nuEkWR/l4udRzHZBtjGzFor1YrPR6P9WKx0MNhpN96vTuZThyLJ1AJLK/iJFFxjBanBsXIozqkWq2qev1c1Wq19063e0ZBwBNP4JaQ6WRC/i8ajQb5wWBAvnxyghpOqQPkC8L5IEEQKjgxaqOTFsCd65tb6nmlkur1\u002BxwXCgX58KfT7QptwvCK52wrSLcJvtUKOABkQ6HFXwbGsmMRBkchzpjNphLZDSrEn5G1qnsp\u002BPEtheloXouRnXDTTjhb5tXmeyg0IgzuliHp\u002By0OANbiOCDXp1IYo3mMUxBT8/mMA/8QhGH6ZzC4Zwi5ZqoQB9M3h62I/\u002B/SAQpniBmtPvdQyGeYUdgyX8pl05eIBSxmTzQYEYbc42AuJQWLGJNQEcrJG4A4BTHneSW2sqfKOyybkxXMPbAvrx3IsyLzkPJFmUcWYtDntjG6lIvnp8cvKXNIlPoFvstpJRlQPIAAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-09-25T23:24:47.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Program.cs",
+              "RelativeDocumentMoniker": "yuyuyu\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Program.cs",
+              "RelativeToolTip": "yuyuyu\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T23:47:10.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateEditExpense.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Home\\CreateEditExpense.cshtml",
+              "RelativeDocumentMoniker": "yuyuyu\\Views\\Home\\CreateEditExpense.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Home\\CreateEditExpense.cshtml",
+              "RelativeToolTip": "yuyuyu\\Views\\Home\\CreateEditExpense.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-17T00:10:36.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "yuyuyu\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "yuyuyu\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T12:15:43.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "yuyuyu\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "yuyuyu\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwCcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T18:25:25.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Expenses.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Home\\Expenses.cshtml",
+              "RelativeDocumentMoniker": "yuyuyu\\Views\\Home\\Expenses.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Home\\Expenses.cshtml",
+              "RelativeToolTip": "yuyuyu\\Views\\Home\\Expenses.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-11T18:18:46.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "yuyuyu\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Models\\Expense.cs",
+              "RelativeToolTip": "yuyuyu\\Models\\Expense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T13:06:14.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "yuyuyu\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\yuyuyu\\yuyuyu\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "yuyuyu\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T12:58:06.616Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
